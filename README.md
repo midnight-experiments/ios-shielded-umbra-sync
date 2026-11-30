@@ -1,3 +1,5 @@
+> superseded by https://github.com/midnight-experiments/umbra-ios-client
+
 # ios-shielded-umbra-sync
 
 A native iOS client for UmbraDB's private shielded sync. A wallet finds its shielded coins without telling the server
